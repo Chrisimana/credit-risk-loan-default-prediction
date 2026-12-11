@@ -1,8 +1,6 @@
-# Dependensi aplikasi demo (Streamlit). Versi disematkan sesuai lingkungan pelatihan karena
-# berkas model (.joblib) harus dimuat dengan versi scikit-learn dan XGBoost yang sama.
 streamlit>=1.40
 pandas==2.2.3
 numpy==2.2.3
 scikit-learn==1.8.0
-xgboost==3.4.1
+xgboost-cpu==3.4.1
 joblib==1.4.2
