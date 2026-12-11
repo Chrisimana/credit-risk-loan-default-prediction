@@ -1,0 +1,113 @@
+{
+  "model": "XGBoost (tuned dengan Optuna), dibungkus Pipeline scikit-learn",
+  "metrics_test": {
+    "roc_auc": 0.9533,
+    "gini": 0.9066,
+    "ks": 0.7672,
+    "pr_auc": 0.9122,
+    "log_loss": 0.1807,
+    "brier": 0.0501
+  },
+  "policy": {
+    "lgd": 0.6,
+    "horizon": 1.0,
+    "fixed_cutoff": 0.20999999999999996
+  },
+  "grade_rate": {
+    "A": 0.0749,
+    "B": 0.1099,
+    "C": 0.1349,
+    "D": 0.1531,
+    "E": 0.1677,
+    "F": 0.1853,
+    "G": 0.2016
+  },
+  "n_train": 25927,
+  "n_test": 6482,
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "pandas": "2.2.3"
+  },
+  "schema": {
+    "person_age": {
+      "type": "num",
+      "min": 20.0,
+      "max": 94.0,
+      "default": 26.0
+    },
+    "person_income": {
+      "type": "num",
+      "min": 4000.0,
+      "max": 2039784.0,
+      "default": 55000.0
+    },
+    "person_home_ownership": {
+      "type": "cat",
+      "options": [
+        "MORTGAGE",
+        "OTHER",
+        "OWN",
+        "RENT"
+      ],
+      "default": "RENT"
+    },
+    "person_emp_length": {
+      "type": "num",
+      "min": 0.0,
+      "max": 41.0,
+      "default": 4.0
+    },
+    "loan_intent": {
+      "type": "cat",
+      "options": [
+        "DEBTCONSOLIDATION",
+        "EDUCATION",
+        "HOMEIMPROVEMENT",
+        "MEDICAL",
+        "PERSONAL",
+        "VENTURE"
+      ],
+      "default": "EDUCATION"
+    },
+    "loan_grade": {
+      "type": "cat",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "default": "A"
+    },
+    "loan_amnt": {
+      "type": "num",
+      "min": 500.0,
+      "max": 35000.0,
+      "default": 8000.0
+    },
+    "loan_int_rate": {
+      "type": "num",
+      "min": 5.42,
+      "max": 23.22,
+      "default": 10.99
+    },
+    "cb_person_default_on_file": {
+      "type": "cat",
+      "options": [
+        "N",
+        "Y"
+      ],
+      "default": "N"
+    },
+    "cb_person_cred_hist_length": {
+      "type": "num",
+      "min": 2.0,
+      "max": 30.0,
+      "default": 4.0
+    }
+  }
+}
