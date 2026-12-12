@@ -14,6 +14,9 @@ st.set_page_config(page_title='Credit Risk Predictor', page_icon='🏦', layout=
 @st.cache_resource
 def load_artifacts():
     model = joblib.load('models/credit_pipeline.joblib')
+    clf = model.named_steps['model']
+    clf.set_params(n_jobs=1)                      # batasi thread agar hemat memori di server kecil
+    clf.get_booster().set_param({'nthread': 1})
     with open('models/meta.json', encoding='utf-8') as f:
         meta = json.load(f)
     return model, meta
