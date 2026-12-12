@@ -8,7 +8,7 @@ import xgboost as xgb
 
 from features import add_features, instance_labels
 
-st.set_page_config(page_title='Credit Risk Predictor', page_icon='🏦', layout='wide')
+st.set_page_config(page_title='Credit Risk Predictor', layout='wide')
 
 
 @st.cache_resource
@@ -75,7 +75,7 @@ with st.sidebar:
                'Data: Credit Risk Dataset (Kaggle).')
 
 # ----------------------------------------------------------------------------- header
-st.title('🏦 Credit Risk Predictor')
+st.title('Credit Risk Predictor')
 st.write('Isi data pemohon pinjaman untuk melihat **estimasi probabilitas gagal bayar (PD)**, keputusan persetujuan '
          'berdasarkan ekspektasi laba, dan faktor yang paling memengaruhi estimasi tersebut.')
 

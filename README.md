@@ -2,7 +2,7 @@
 
 Model machine learning yang memprediksi **probabilitas gagal bayar (PD)** pemohon pinjaman, lalu mengubahnya menjadi **keputusan persetujuan kredit yang memaksimalkan laba**, lengkap dengan penjelasan alasan di balik tiap prediksi dan demo interaktif.
 
-> **Demo live:** https://LINK-APP-ANDA.streamlit.app
+> **Demo live:** https://chrisimana-credit-risk-loan-default-prediction.streamlit.app/
 
 ---
 
@@ -100,7 +100,7 @@ Aplikasi Streamlit menerima data pemohon, lalu menampilkan PD, PD titik impas pi
 ## Cara menjalankan
 
 ```bash
-git clone https://github.com/USERNAME/REPO.git
+git clone https://github.com/Chrisimana/credit-risk-loan-default-prediction
 cd REPO
 python -m venv .venv
 .venv\Scripts\activate            # Windows (Mac/Linux: source .venv/bin/activate)
