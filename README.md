@@ -130,3 +130,7 @@ Scorecard tradisional (WoE dan *binning*) sebagai pembanding, estimasi LGD dan E
 ## Kredit
 
 Dataset: *Credit Risk Dataset* (Kaggle). Library: scikit-learn, XGBoost, LightGBM, Optuna, SHAP, Streamlit.
+
+## Lisensi
+
+Kode pada repositori ini berlisensi [MIT](LICENSE.md). Model dilatih sendiri dalam proyek ini, tetapi pemakaiannya tetap mengikuti ketentuan sumber data yang digunakan.
